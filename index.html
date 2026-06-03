@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html dir="rtl" lang="ar">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <title>العلوم | بوابة المعرفة</title>
+    <!-- Google Fonts + Font Awesome for crisp icons -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <!-- ملف CSS الخارجي -->
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+
+<!-- شريط التنقل الحديث -->
+<div class="navbar">
+    <div class="nav-container">
+        <div class="menu">
+            <ul>
+                <li><a href="#main"><i class="fas fa-flask"></i> الصفحة الرئيسية</a></li>
+                <li><a href="#photo"><i class="fas fa-images"></i> المعرض البصري</a></li>
+                <li><a href="#footer"><i class="fas fa-info-circle"></i> نبذة وتواصل</a></li>
+            </ul>
+        </div>
+    </div>
+</div>
+
+<!-- بطاقة الطالب والمشرف (إضافة جديدة) -->
+<div class="credit-banner">
+    <div class="container">
+        <div class="credit-card">
+            <i class="fas fa-graduation-cap"></i>
+            <div class="credit-text">
+                <span class="credit-label">إعداد الطالب</span>
+                <span class="credit-name">فيصل بن طلال</span>
+                <span class="credit-separator">|</span>
+                <span class="credit-label">بإشراف المعلم</span>
+                <span class="credit-name">محمد القصير</span>
+            </div>
+            <i class="fas fa-chalkboard-user"></i>
+        </div>
+    </div>
+</div>
+
+<!-- القسم الرئيسي: تعريف العلم -->
+<div class="hero" id="main">
+    <div class="container">
+        <h1 id="def">🔍 ماهو العلم؟</h1>
+        <div class="subhead">أسلوب منهجي يبني وينظم المعرفة في شكل تفسيرات وتوقعات قابلة للاختبار حول الكون 🌌</div>
+        <div class="description">
+            <i class="fas fa-microscope" style="margin-left: 8px;"></i> 
+            يرتكز مفهوم العلم على المنهجية العلمية التي تدرس البيانات، تضع فرضيات، وتختبرها للوصول إلى معرفة قائمة على التجربة والتأكد من صحتها بدل التخمين.
+        </div>
+    </div>
+</div>
+
+<!-- أقسام العلم بشكل بطاقات أنيقة (الفرع الرئيسي) -->
+<div class="branches-section">
+    <div class="container">
+        <div class="section-title">فروع العلم الحديث</div>
+        <div class="card-grid">
+            <div class="science-card">
+                <div class="card-icon"><i class="fas fa-leaf"></i></div>
+                <h3>العلوم الطبيعية</h3>
+                <p>الأحياء، الكيمياء، الفيزياء، علوم الأرض — تدرس الظواهر الطبيعية من خلال الملاحظة والتجربة.</p>
+            </div>
+            <div class="science-card">
+                <div class="card-icon"><i class="fas fa-users"></i></div>
+                <h3>العلوم الاجتماعية</h3>
+                <p>علم النفس، الاقتصاد، علم الاجتماع، الأنثروبولوجيا — تفهم السلوك البشري والمجتمعات.</p>
+            </div>
+            <div class="science-card">
+                <div class="card-icon"><i class="fas fa-square-root-alt"></i></div>
+                <h3>العلوم الشكلية</h3>
+                <p>المنطق، الرياضيات، علوم الحاسوب النظرية — تهتم بالأنظمة الرمزية المجردة والبراهين.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- قسم الصور والفيديو (المعرض) -->
+<div class="gallery" id="photo">
+    <div class="container">
+        <div class="gallery-title"><i class="fas fa-camera-retro"></i> معرض العلوم | رحلة بصرية</div>
+        <div class="media-grid">
+            <!-- صورة أولى (x1.png) -->
+            <div class="media-item">
+                <img src="x1.png" alt="مفهوم العلم التجريبي" loading="lazy" onerror="this.src='https://placehold.co/600x400/e2f0f9/2c7a7b?text=Science+Visual'">
+                <div class="caption">🔬 رحلة الاستكشاف العلمي</div>
+            </div>
+            <!-- فيديو -->
+            <div class="media-item">
+                <video controls autoplay muted loop playsinline style="width:100%">
+                    <source src="x2.mp4" type="video/mp4">
+                    متصفحك لا يدعم تشغيل الفيديو.
+                </video>
+                <div class="caption">🎥 تجارب علمية تفاعلية | عناصر الطبيعة</div>
+            </div>
+            <!-- صورة ثالثة (x3.jpg) -->
+            <div class="media-item">
+                <img src="x3.jpg" alt="الفيزياء والفضاء" loading="lazy" onerror="this.src='https://placehold.co/600x400/f0f9ff/2c7a7b?text=Astronomy+%26+Physics'">
+                <div class="caption">🌌 الكون والفيزياء الفلكية</div>
+            </div>
+            <!-- صورة رابعة (x4.png) -->
+            <div class="media-item">
+                <img src="x4.png" alt="البيولوجيا الجزيئية" loading="lazy" onerror="this.src='https://placehold.co/600x400/e0f2fe/2c7a7b?text=Biology+Innovation'">
+                <div class="caption">🧬 الحمض النووي والتطور العلمي</div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- فوتر حديث يحتوي على روابط تواصل ومعلومات إضافية -->
+<div class="footer-modern" id="footer">
+    <div class="footer-content">
+        <ul class="footer-links">
+            <li><a href="#"><i class="fas fa-envelope"></i> للتواصل معنا</a></li>
+            <li><a href="#"><i class="fas fa-book-open"></i> لمزيد من المعلومات</a></li>
+            <li><a href="#"><i class="fab fa-twitter"></i> تويتر العلمي</a></li>
+        </ul>
+    </div>
+    <div class="copyright">
+        <i class="far fa-copyright"></i> 2025 بوابة العلوم | المعرفة منهج وحياة
+    </div>
+</div>
+
+<!-- سكريبت لتحسين تجربة الصور والفيديو -->
+<script>
+    // تحسين تجربة الصور والفيديو في حال فشل التحميل
+    document.querySelectorAll('img').forEach(img => {
+        img.addEventListener('error', function(e) {
+            if (!this.dataset.fallbackSet) {
+                this.dataset.fallbackSet = 'true';
+                if (!this.src.includes('placehold.co')) {
+                    this.src = 'https://placehold.co/600x400/edf2f7/2b6cb0?text=صورة+توضيحية+للعلوم';
+                }
+                console.log('تم استخدام صورة احتياطية نظراً لعدم وجود الملف الأصلي');
+            }
+        });
+    });
+    // فيديو fallback لطيف
+    const videos = document.querySelectorAll('video');
+    videos.forEach(vid => {
+        vid.addEventListener('error', function() {
+            if (!vid.querySelector('source')?.src.includes('fallback')) {
+                const fallbackMsg = document.createElement('div');
+                fallbackMsg.style.background = '#e2e8f0';
+                fallbackMsg.style.padding = '2rem';
+                fallbackMsg.style.textAlign = 'center';
+                fallbackMsg.style.borderRadius = '20px';
+                fallbackMsg.innerHTML = '<i class="fas fa-video" style="font-size:2rem; color:#2c7a7b;"></i><p style="margin-top:10px">فيديو توضيحي للعلوم — يُرجى التأكد من ملف x2.mp4</p>';
+                vid.parentNode.insertBefore(fallbackMsg, vid);
+                vid.style.display = 'none';
+            }
+        });
+    });
+</script>
+</body>
+</html>
